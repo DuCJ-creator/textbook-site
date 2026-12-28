@@ -1,0 +1,592 @@
+{
+  "book": "B2",
+  "lesson": "L1",
+  "title": "",
+  "status": "published",
+  "vocabulary": {
+    "rows": [
+      {
+        "id": "b2l1-v01",
+        "base": "champion",
+        "verb": [
+          {
+            "en": "champion",
+            "zh": "擁護、倡導",
+            "example": "The students championed the plan to open a school garden."
+          }
+        ],
+        "noun": [
+          {
+            "en": "champion",
+            "zh": "冠軍、優勝者",
+            "example": "The defending champion won the final without dropping a set."
+          },
+          {
+            "en": "championship",
+            "zh": "錦標賽、冠軍頭銜",
+            "example": "Our school hosted the regional basketball championship."
+          }
+        ],
+        "adj": [],
+        "adv": []
+      },
+      {
+        "id": "b2l1-v02",
+        "base": "dedicate",
+        "verb": [
+          {
+            "en": "dedicate",
+            "zh": "投入、奉獻、獻給",
+            "example": "She dedicates two hours a week to helping younger students."
+          }
+        ],
+        "noun": [
+          {
+            "en": "dedication",
+            "zh": "奉獻、投入、專心致力",
+            "example": "His dedication to the team inspired the new players."
+          }
+        ],
+        "adj": [
+          {
+            "en": "dedicated",
+            "zh": "盡心盡力的、專用的",
+            "example": "Mina is a dedicated volunteer at the animal shelter."
+          }
+        ],
+        "adv": []
+      },
+      {
+        "id": "b2l1-v03",
+        "base": "injure",
+        "verb": [
+          {
+            "en": "injure",
+            "zh": "使受傷",
+            "example": "A runner injured his ankle during practice."
+          }
+        ],
+        "noun": [
+          {
+            "en": "injury",
+            "zh": "傷害、傷勢",
+            "example": "Her knee injury kept her out of the final."
+          }
+        ],
+        "adj": [
+          {
+            "en": "injured",
+            "zh": "受傷的",
+            "example": "The injured player watched the match from the bench."
+          }
+        ],
+        "adv": []
+      },
+      {
+        "id": "b2l1-v04",
+        "base": "succeed",
+        "verb": [
+          {
+            "en": "succeed",
+            "zh": "成功、達成目標、接任",
+            "example": "We finally succeeded in fixing the old bicycle."
+          }
+        ],
+        "noun": [
+          {
+            "en": "success",
+            "zh": "成功、成功的事物",
+            "example": "The school concert was a great success."
+          }
+        ],
+        "adj": [
+          {
+            "en": "successful",
+            "zh": "成功的、達成目標的",
+            "example": "The team ran a successful fundraiser for the library."
+          },
+          {
+            "en": "unsuccessful",
+            "zh": "不成功的、未奏效的",
+            "example": "Our first attempt to start the engine was unsuccessful."
+          },
+          {
+            "en": "successive",
+            "zh": "連續的、接連的",
+            "example": "The team won three successive games."
+          }
+        ],
+        "adv": [
+          {
+            "en": "successfully",
+            "zh": "成功地、順利地",
+            "example": "The technician successfully recovered the missing files."
+          },
+          {
+            "en": "unsuccessfully",
+            "zh": "未成功地、徒勞地",
+            "example": "She tried unsuccessfully to open the stuck window."
+          },
+          {
+            "en": "successively",
+            "zh": "依序地、接連地",
+            "example": "Each speaker was called to the stage successively."
+          }
+        ]
+      },
+      {
+        "id": "b2l1-v05",
+        "base": "pain",
+        "verb": [
+          {
+            "en": "pain",
+            "zh": "使痛苦、使難過",
+            "example": "It pains me to see my friend give up on her dream."
+          }
+        ],
+        "noun": [
+          {
+            "en": "pain",
+            "zh": "疼痛、痛苦",
+            "example": "I felt a sharp pain in my shoulder."
+          }
+        ],
+        "adj": [
+          {
+            "en": "painful",
+            "zh": "疼痛的、令人痛苦的",
+            "example": "It was painful to put any weight on my injured foot."
+          }
+        ],
+        "adv": [
+          {
+            "en": "painfully",
+            "zh": "痛苦地、令人難受地",
+            "example": "The bus was moving painfully slowly in the heavy traffic."
+          }
+        ]
+      },
+      {
+        "id": "b2l1-v06",
+        "base": "immediate",
+        "verb": [],
+        "noun": [
+          {
+            "en": "immediacy",
+            "zh": "即時性、迫切感、臨場感",
+            "example": "The live broadcast gave the event a sense of immediacy."
+          }
+        ],
+        "adj": [
+          {
+            "en": "immediate",
+            "zh": "立即的、眼前的",
+            "example": "The fallen tree needs immediate attention."
+          }
+        ],
+        "adv": [
+          {
+            "en": "immediately",
+            "zh": "立刻、馬上",
+            "example": "Please call me immediately if the schedule changes."
+          }
+        ]
+      },
+      {
+        "id": "b2l1-v07",
+        "base": "collapse",
+        "verb": [
+          {
+            "en": "collapse",
+            "zh": "倒塌、倒下、瓦解",
+            "example": "The old shed collapsed during the storm."
+          }
+        ],
+        "noun": [
+          {
+            "en": "collapse",
+            "zh": "倒塌、崩潰、瓦解",
+            "example": "The collapse of the bridge cut off access to the village."
+          }
+        ],
+        "adj": [],
+        "adv": []
+      },
+      {
+        "id": "b2l1-v08",
+        "base": "medical",
+        "verb": [
+          {
+            "en": "medicate",
+            "zh": "給予藥物治療",
+            "example": "The vet decided to medicate the dog to ease its pain."
+          }
+        ],
+        "noun": [
+          {
+            "en": "medication",
+            "zh": "藥物、藥物治療",
+            "example": "She keeps her medication in a labeled box."
+          },
+          {
+            "en": "medicine",
+            "zh": "藥、醫學",
+            "example": "He decided to study medicine after high school."
+          }
+        ],
+        "adj": [
+          {
+            "en": "medical",
+            "zh": "醫療的、醫學的",
+            "example": "The runners received medical care at the finish line."
+          }
+        ],
+        "adv": []
+      },
+      {
+        "id": "b2l1-v09",
+        "base": "staff",
+        "verb": [
+          {
+            "en": "staff",
+            "zh": "為……配置人員",
+            "example": "Volunteers staff the information desk on weekends."
+          }
+        ],
+        "noun": [
+          {
+            "en": "staff",
+            "zh": "全體員工、工作人員",
+            "example": "The library staff helped me find the book."
+          }
+        ],
+        "adj": [],
+        "adv": []
+      },
+      {
+        "id": "b2l1-v10",
+        "base": "courage",
+        "verb": [
+          {
+            "en": "encourage",
+            "zh": "鼓勵、促進",
+            "example": "Our teacher encourages us to ask questions."
+          },
+          {
+            "en": "discourage",
+            "zh": "使洩氣、勸阻",
+            "example": "The steep trail may discourage some hikers from continuing."
+          }
+        ],
+        "noun": [
+          {
+            "en": "courage",
+            "zh": "勇氣",
+            "example": "It took courage to admit the mistake."
+          }
+        ],
+        "adj": [
+          {
+            "en": "courageous",
+            "zh": "勇敢的、有勇氣的",
+            "example": "It was courageous of her to speak up for her classmate."
+          },
+          {
+            "en": "encouraging",
+            "zh": "令人振奮的、令人有信心的",
+            "example": "The first round of feedback was encouraging."
+          },
+          {
+            "en": "discouraging",
+            "zh": "令人洩氣的、使人灰心的",
+            "example": "It was discouraging to see so few people sign up."
+          },
+          {
+            "en": "encouraged",
+            "zh": "受到鼓舞的、找回信心的",
+            "example": "We felt encouraged by the coach's feedback."
+          },
+          {
+            "en": "discouraged",
+            "zh": "灰心的、洩氣的",
+            "example": "Leo felt discouraged after his second attempt failed."
+          }
+        ],
+        "adv": [
+          {
+            "en": "courageously",
+            "zh": "勇敢地",
+            "example": "She spoke courageously about the unfair rule."
+          }
+        ]
+      },
+      {
+        "id": "b2l1-v11",
+        "base": "strength",
+        "verb": [
+          {
+            "en": "strengthen",
+            "zh": "加強、增強、鞏固",
+            "example": "Regular practice can strengthen your reading skills."
+          }
+        ],
+        "noun": [
+          {
+            "en": "strength",
+            "zh": "力量、強度、優點",
+            "example": "Patience is one of her greatest strengths."
+          }
+        ],
+        "adj": [
+          {
+            "en": "strong",
+            "zh": "強壯的、強勁的、牢固的",
+            "example": "A strong wind blew the papers off the table."
+          }
+        ],
+        "adv": [
+          {
+            "en": "strongly",
+            "zh": "強烈地、堅決地",
+            "example": "The players strongly opposed the rule change."
+          }
+        ]
+      },
+      {
+        "id": "b2l1-v12",
+        "base": "support",
+        "verb": [
+          {
+            "en": "support",
+            "zh": "支持、支撐、扶養",
+            "example": "Several local shops support the school festival every year."
+          }
+        ],
+        "noun": [
+          {
+            "en": "support",
+            "zh": "支持、援助、支撐",
+            "example": "We couldn't have finished the project without your support."
+          },
+          {
+            "en": "supporter",
+            "zh": "支持者、擁護者",
+            "example": "A longtime supporter of the team donated new uniforms."
+          }
+        ],
+        "adj": [
+          {
+            "en": "supportive",
+            "zh": "給予支持的、願意幫忙的",
+            "example": "My classmates were supportive when I was nervous about presenting."
+          }
+        ],
+        "adv": []
+      },
+      {
+        "id": "b2l1-v13",
+        "base": "struggle",
+        "verb": [
+          {
+            "en": "struggle",
+            "zh": "努力應付、掙扎、奮力",
+            "example": "Many students struggle to stay focused in a noisy room."
+          },
+          {
+            "en": "struggled",
+            "zh": "曾努力應付、曾掙扎（struggle 的過去式和過去分詞）",
+            "example": "I struggled to finish the race after my shoe came loose."
+          }
+        ],
+        "noun": [
+          {
+            "en": "struggle",
+            "zh": "艱難的努力、奮鬥、掙扎",
+            "example": "Finding an affordable apartment was a real struggle."
+          }
+        ],
+        "adj": [
+          {
+            "en": "struggling",
+            "zh": "處境艱難的、努力撐下去的",
+            "example": "The community organized a fundraiser for the struggling bookstore."
+          }
+        ],
+        "adv": []
+      },
+      {
+        "id": "b2l1-v14",
+        "base": "pride",
+        "verb": [],
+        "noun": [
+          {
+            "en": "pride",
+            "zh": "自豪、驕傲、自尊",
+            "example": "She takes pride in making her own bread."
+          }
+        ],
+        "adj": [
+          {
+            "en": "proud",
+            "zh": "自豪的、驕傲的",
+            "example": "We are proud of how much the team has improved."
+          }
+        ],
+        "adv": [
+          {
+            "en": "proudly",
+            "zh": "自豪地、驕傲地",
+            "example": "He proudly showed his grandparents the medal he had won."
+          }
+        ]
+      },
+      {
+        "id": "b2l1-v15",
+        "base": "emote",
+        "verb": [
+          {
+            "en": "emote",
+            "zh": "強烈表露情緒（常指表演中）",
+            "example": "The director asked the actor to emote more in the final scene."
+          }
+        ],
+        "noun": [
+          {
+            "en": "emotion",
+            "zh": "情緒、情感",
+            "example": "Relief was the first emotion I felt when the match ended."
+          }
+        ],
+        "adj": [
+          {
+            "en": "emotional",
+            "zh": "情緒激動的、與情感有關的",
+            "example": "She became emotional as she thanked her coach."
+          },
+          {
+            "en": "emotive",
+            "zh": "激起強烈情緒的",
+            "example": "The speaker used emotive language to draw attention to the issue."
+          }
+        ],
+        "adv": [
+          {
+            "en": "emotionally",
+            "zh": "在情感上、情緒激動地",
+            "example": "The long recovery was emotionally exhausting."
+          },
+          {
+            "en": "emotively",
+            "zh": "以激起情緒的方式、動情地",
+            "example": "The narrator spoke emotively about the families' experiences."
+          }
+        ]
+      },
+      {
+        "id": "b2l1-v16",
+        "base": "admire",
+        "verb": [
+          {
+            "en": "admire",
+            "zh": "欽佩、欣賞",
+            "example": "I admire the way she stays calm under pressure."
+          }
+        ],
+        "noun": [
+          {
+            "en": "admiration",
+            "zh": "欽佩、敬佩、讚賞",
+            "example": "The coach expressed admiration for the team's patience."
+          }
+        ],
+        "adj": [
+          {
+            "en": "admirable",
+            "zh": "值得欽佩的、令人敬佩的",
+            "example": "Her willingness to help others is admirable."
+          }
+        ],
+        "adv": []
+      },
+      {
+        "id": "b2l1-v17",
+        "base": "respect",
+        "verb": [
+          {
+            "en": "respect",
+            "zh": "尊重、敬重、遵守",
+            "example": "We can disagree and still respect each other's opinions."
+          },
+          {
+            "en": "disrespect",
+            "zh": "不尊重、對……失禮",
+            "example": "Mocking a teammate's mistake disrespects the whole team."
+          }
+        ],
+        "noun": [
+          {
+            "en": "respect",
+            "zh": "尊重、敬意",
+            "example": "The players showed respect for their opponents after the match."
+          },
+          {
+            "en": "disrespect",
+            "zh": "不尊重、無禮",
+            "example": "The coach considered the interruption a sign of disrespect."
+          }
+        ],
+        "adj": [
+          {
+            "en": "respectful",
+            "zh": "有禮貌的、表示尊重的",
+            "example": "The students stayed respectful during the debate."
+          },
+          {
+            "en": "respected",
+            "zh": "受人尊敬的",
+            "example": "She is a respected coach in the local sports community."
+          },
+          {
+            "en": "disrespectful",
+            "zh": "無禮的、不尊重人的",
+            "example": "It is disrespectful to laugh while someone is speaking."
+          },
+          {
+            "en": "respective",
+            "zh": "各自的、分別的",
+            "example": "After the break, the students returned to their respective classrooms."
+          }
+        ],
+        "adv": [
+          {
+            "en": "respectfully",
+            "zh": "恭敬地、有禮貌地",
+            "example": "He respectfully asked the referee to explain the decision."
+          },
+          {
+            "en": "disrespectfully",
+            "zh": "無禮地、不尊重地",
+            "example": "One player spoke disrespectfully to the referee."
+          },
+          {
+            "en": "respectively",
+            "zh": "分別地、依所列順序",
+            "example": "Mia and Leo finished first and second, respectively."
+          }
+        ]
+      }
+    ]
+  },
+  "phrases": {
+    "items": []
+  },
+  "grammar": {
+    "points": [],
+    "sentence_structures": {
+      "items": []
+    }
+  },
+  "text_genre": {
+    "raw_text": ""
+  }
+}
