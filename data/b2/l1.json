@@ -583,7 +583,230 @@
   "grammar": {
     "points": [],
     "sentence_structures": {
-      "items": []
+      "items": [
+        {
+          "id": "b2l1-s001",
+          "sentence": "The starting gun *sounds* in the stadium with a loud bang!",
+          "type": "simple",
+          "pattern": "S + Vi + Prepositional phrases"
+        },
+        {
+          "id": "b2l1-s002",
+          "sentence": "The crowd *watches* the UK’s Derek Redmond take off, and many *think* he has a good chance of winning the race.",
+          "type": "compound-complex",
+          "pattern": "S + Vt + O + Bare infinitive + and + S + Vt + Content clause (omitted that)"
+        },
+        {
+          "id": "b2l1-s003",
+          "sentence": "Years of training and dedication *have brought* him to this moment: a four-hundred-meter race at the 1992 Olympics in front of a crowd of 65,000.",
+          "type": "simple",
+          "pattern": "S + Vt + O + Prepositional phrase + Appositive after colon"
+        },
+        {
+          "id": "b2l1-s004",
+          "sentence": "He *has* his heart set on winning a gold medal.",
+          "type": "simple",
+          "pattern": "S + Vt + O + Participial complement"
+        },
+        {
+          "id": "b2l1-s005",
+          "sentence": "Four years ago, he *was forced* to miss the Olympics due to an injury, but now this *is* his moment.",
+          "type": "compound",
+          "pattern": "Adverbial phrase + S + Passive V + Infinitival phrase + but + Adverb + S + Linking V + C"
+        },
+        {
+          "id": "b2l1-s006",
+          "sentence": "This *is* his time to show the world what he can do.",
+          "type": "complex",
+          "pattern": "S + Linking V + C with infinitival phrase containing a what-clause"
+        },
+        {
+          "id": "b2l1-s007",
+          "sentence": "One hundred meters.",
+          "type": "simple",
+          "pattern": "Noun phrase (distance)"
+        },
+        {
+          "id": "b2l1-s008",
+          "sentence": "He*’s* hungry for success.",
+          "type": "simple",
+          "pattern": "S + Linking V + C"
+        },
+        {
+          "id": "b2l1-s009",
+          "sentence": "Now he *must speed up*.",
+          "type": "simple",
+          "pattern": "Adverb + S + Modal verb phrase"
+        },
+        {
+          "id": "b2l1-s010",
+          "sentence": "He *races* ahead of the others, and the medal *feels* closer with every step.",
+          "type": "compound",
+          "pattern": "S + Vi + Adverbial phrase + and + S + Linking V + C + Prepositional phrase"
+        },
+        {
+          "id": "b2l1-s011",
+          "sentence": "One hundred and fifty meters....",
+          "type": "simple",
+          "pattern": "Noun phrase (distance)"
+        },
+        {
+          "id": "b2l1-s012",
+          "sentence": "Suddenly, he *feels* a sharp pain in his leg.",
+          "type": "simple",
+          "pattern": "Adverb + S + Vt + O + Prepositional phrase"
+        },
+        {
+          "id": "b2l1-s013",
+          "sentence": "The pain *is* unbearable, and he *grabs* his powerless limb in horror.",
+          "type": "compound",
+          "pattern": "S + Linking V + C + and + S + Vt + O + Prepositional phrase"
+        },
+        {
+          "id": "b2l1-s014",
+          "sentence": "Immediately, he *realizes* what has happened: his right hamstring *is* completely torn.",
+          "type": "compound-complex",
+          "pattern": "Adverb + S + Vt + Content clause (what...) + colon + S + Linking V + C"
+        },
+        {
+          "id": "b2l1-s015",
+          "sentence": "All eyes in the crowd *are* on him, watching him collapse to the ground in pain.",
+          "type": "simple",
+          "pattern": "S + Linking V + Prepositional complement + Participial phrase"
+        },
+        {
+          "id": "b2l1-s016",
+          "sentence": "In spite of starting off strong, he *has now lost* both the race and his dream.",
+          "type": "simple",
+          "pattern": "Concessive prepositional phrase + S + Vt + Compound O (both...and)"
+        },
+        {
+          "id": "b2l1-s017",
+          "sentence": "Within seconds, medical staff members *rush* to his side.",
+          "type": "simple",
+          "pattern": "Prepositional phrase + S + Vi + Prepositional phrase"
+        },
+        {
+          "id": "b2l1-s018",
+          "sentence": "But before they can reach him, Derek slowly and painfully *rises* to his feet.",
+          "type": "complex",
+          "pattern": "Connective + Adverbial clause (before...) + S + Adverbs + Vi + Prepositional phrase"
+        },
+        {
+          "id": "b2l1-s019",
+          "sentence": "Somehow, he *finds* the courage to keep going.",
+          "type": "simple",
+          "pattern": "Adverb + S + Vt + O with infinitival phrase"
+        },
+        {
+          "id": "b2l1-s020",
+          "sentence": "Somehow, he *finds* the strength to finish the race.",
+          "type": "simple",
+          "pattern": "Adverb + S + Vt + O with infinitival phrase"
+        },
+        {
+          "id": "b2l1-s021",
+          "sentence": "In tears, he *hops* toward the finish line.",
+          "type": "simple",
+          "pattern": "Prepositional phrase + S + Vi + Prepositional phrase"
+        },
+        {
+          "id": "b2l1-s022",
+          "sentence": "He *doesn’t even hear* the officials trying to stop him.",
+          "type": "simple",
+          "pattern": "S + Vt + O + Participial complement"
+        },
+        {
+          "id": "b2l1-s023",
+          "sentence": "The whole stadium *stands* and *cheers* in support.",
+          "type": "simple",
+          "pattern": "S + Coordinated intransitive verbs + Prepositional phrase"
+        },
+        {
+          "id": "b2l1-s024",
+          "sentence": "There*’s* only one thing on his mind: finishing the race despite the burning pain.",
+          "type": "simple",
+          "pattern": "Existential there + V + S + Prepositional phrase + Gerund phrase after colon"
+        },
+        {
+          "id": "b2l1-s025",
+          "sentence": "Nothing else *matters*.",
+          "type": "simple",
+          "pattern": "S + Vi"
+        },
+        {
+          "id": "b2l1-s026",
+          "sentence": "As he keeps moving forward, Derek suddenly *feels* a familiar arm around him.",
+          "type": "complex",
+          "pattern": "Adverbial clause (As...) + S + Adverb + Vt + O + Prepositional phrase"
+        },
+        {
+          "id": "b2l1-s027",
+          "sentence": "Derek’s father, Jim, *has run down* from his seat in the stands and *has made* his way past the security guards and officials.",
+          "type": "simple",
+          "pattern": "S + Appositive + Vi + Prepositional phrase + and + Vt + O + Prepositional phrase"
+        },
+        {
+          "id": "b2l1-s028",
+          "sentence": "No one *can stop* him from helping his son.",
+          "type": "simple",
+          "pattern": "S + Modal + Vt + O + Prepositional gerund phrase"
+        },
+        {
+          "id": "b2l1-s029",
+          "sentence": "With tears in his eyes, he *says*, “You *don’t have* to do this, son!",
+          "type": "simple",
+          "pattern": "Prepositional phrase + S + Reporting V + Direct speech (S + V + Infinitive + Vocative)"
+        },
+        {
+          "id": "b2l1-s030",
+          "sentence": "You*’re* already a champion.",
+          "type": "simple",
+          "pattern": "S + Linking V + Adverb + C"
+        },
+        {
+          "id": "b2l1-s031",
+          "sentence": "You*’ve got* nothing to prove.”",
+          "type": "simple",
+          "pattern": "S + Vt + O with infinitival phrase"
+        },
+        {
+          "id": "b2l1-s032",
+          "sentence": "“Dad, I have to finish this!” *is* all that Derek replies.",
+          "type": "complex",
+          "pattern": "Quoted speech (S) + Linking V + C with relative clause (that...)"
+        },
+        {
+          "id": "b2l1-s033",
+          "sentence": "“In that case, my boy, we*’re going to finish* this together!”",
+          "type": "simple",
+          "pattern": "Prepositional phrase + Vocative + S + Verb phrase + O + Adverb"
+        },
+        {
+          "id": "b2l1-s034",
+          "sentence": "Arm in arm and in tears, the Redmonds *struggle* toward the finish line in one of the greatest moments in Olympic history.",
+          "type": "simple",
+          "pattern": "Adverbial phrases + S + Vi + Prepositional phrases"
+        },
+        {
+          "id": "b2l1-s035",
+          "sentence": "Pride, courage, and a father’s love *carry* them *through* as 65,000 emotional spectators watch in admiration and respect.",
+          "type": "complex",
+          "pattern": "Compound S + Phrasal V + O + Adverbial clause (as...)"
+        },
+        {
+          "id": "b2l1-s036",
+          "sentence": "The people of the world *have seen* someone fall and rise again—despite the disappointment, despite the pain.",
+          "type": "simple",
+          "pattern": "S + Vt + O + Coordinated bare infinitives + Concessive phrases"
+        },
+        {
+          "id": "b2l1-s037",
+          "sentence": "They *have seen* the heart of a champion.",
+          "type": "simple",
+          "pattern": "S + Vt + O"
+        }
+      ]
     }
   },
   "text_genre": {
