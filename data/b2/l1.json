@@ -578,10 +578,1234 @@
     ]
   },
   "phrases": {
-    "items": []
+    "items": [
+      {
+        "id": "b2l1-p001",
+        "phrase": "have a good chance of",
+        "pos": "ph.",
+        "zh": "很有可能……",
+        "example_en": "She has a good chance of winning.",
+        "example_zh": "她很有可能獲勝。"
+      },
+      {
+        "id": "b2l1-p002",
+        "phrase": "in front of a crowd of",
+        "pos": "ph.",
+        "zh": "在一群……面前",
+        "example_en": "He spoke in front of a crowd of fans.",
+        "example_zh": "他在一群粉絲面前發言。"
+      },
+      {
+        "id": "b2l1-p003",
+        "phrase": "have one’s heart set on",
+        "pos": "ph.",
+        "zh": "一心想要……",
+        "example_en": "She has her heart set on studying abroad.",
+        "example_zh": "她一心想出國留學。"
+      },
+      {
+        "id": "b2l1-p004",
+        "phrase": "due to",
+        "pos": "ph.",
+        "zh": "由於",
+        "example_en": "The game was canceled due to rain.",
+        "example_zh": "比賽因下雨取消。"
+      },
+      {
+        "id": "b2l1-p005",
+        "phrase": "be forced to",
+        "pos": "ph.",
+        "zh": "被迫……",
+        "example_en": "We were forced to leave early.",
+        "example_zh": "我們被迫提早離開。"
+      },
+      {
+        "id": "b2l1-p006",
+        "phrase": "hungry for success",
+        "pos": "ph.",
+        "zh": "渴望成功",
+        "example_en": "The young athlete is hungry for success.",
+        "example_zh": "這位年輕運動員渴望成功。"
+      },
+      {
+        "id": "b2l1-p007",
+        "phrase": "speed up",
+        "pos": "ph.",
+        "zh": "加速",
+        "example_en": "Please speed up the process.",
+        "example_zh": "請加快流程。"
+      },
+      {
+        "id": "b2l1-p008",
+        "phrase": "race ahead of the others",
+        "pos": "ph.",
+        "zh": "跑在其他人前面",
+        "example_en": "She raced ahead of the others.",
+        "example_zh": "她跑在其他人前面。"
+      },
+      {
+        "id": "b2l1-p009",
+        "phrase": "in the distance",
+        "pos": "ph.",
+        "zh": "在遠處",
+        "example_en": "A mountain appeared in the distance.",
+        "example_zh": "遠處出現一座山。"
+      },
+      {
+        "id": "b2l1-p010",
+        "phrase": "sound gentle and soothing",
+        "pos": "ph.",
+        "zh": "聽起來溫柔舒緩",
+        "example_en": "The music sounds gentle and soothing.",
+        "example_zh": "音樂聽起來溫柔舒緩。"
+      },
+      {
+        "id": "b2l1-p011",
+        "phrase": "wake up with a severe headache",
+        "pos": "ph.",
+        "zh": "醒來時頭痛劇烈",
+        "example_en": "I woke up with a severe headache.",
+        "example_zh": "我醒來時頭痛劇烈。"
+      },
+      {
+        "id": "b2l1-p012",
+        "phrase": "walk onto the stage",
+        "pos": "ph.",
+        "zh": "走上舞台",
+        "example_en": "The singer walked onto the stage.",
+        "example_zh": "歌手走上舞台。"
+      },
+      {
+        "id": "b2l1-p013",
+        "phrase": "be informed about",
+        "pos": "ph.",
+        "zh": "被告知……",
+        "example_en": "Students were informed about the change.",
+        "example_zh": "學生被告知這項變化。"
+      },
+      {
+        "id": "b2l1-p014",
+        "phrase": "check-up result",
+        "pos": "ph.",
+        "zh": "檢查結果",
+        "example_en": "The doctor explained my check-up result.",
+        "example_zh": "醫生解釋我的檢查結果。"
+      },
+      {
+        "id": "b2l1-p015",
+        "phrase": "freestyle swimming event",
+        "pos": "ph.",
+        "zh": "自由式游泳項目",
+        "example_en": "She entered the freestyle swimming event.",
+        "example_zh": "她參加自由式游泳項目。"
+      },
+      {
+        "id": "b2l1-p016",
+        "phrase": "the upcoming typhoon",
+        "pos": "ph.",
+        "zh": "即將來臨的颱風",
+        "example_en": "We prepared for the upcoming typhoon.",
+        "example_zh": "我們為即將來臨的颱風做準備。"
+      },
+      {
+        "id": "b2l1-p017",
+        "phrase": "on account of",
+        "pos": "ph.",
+        "zh": "由於",
+        "example_en": "The flight was delayed on account of fog.",
+        "example_zh": "航班因霧延誤。"
+      },
+      {
+        "id": "b2l1-p018",
+        "phrase": "have the slightest idea about",
+        "pos": "ph.",
+        "zh": "對……一點概念也沒有",
+        "example_en": "I have no idea about the plan.",
+        "example_zh": "我對這計畫一點概念也沒有。"
+      },
+      {
+        "id": "b2l1-p019",
+        "phrase": "long for",
+        "pos": "ph.",
+        "zh": "渴望",
+        "example_en": "Many people long for peace.",
+        "example_zh": "許多人渴望和平。"
+      },
+      {
+        "id": "b2l1-p020",
+        "phrase": "crave for",
+        "pos": "ph.",
+        "zh": "渴望；想吃",
+        "example_en": "I crave for something sweet.",
+        "example_zh": "我想吃甜食。"
+      },
+      {
+        "id": "b2l1-p021",
+        "phrase": "heavy snowfall",
+        "pos": "ph.",
+        "zh": "大雪",
+        "example_en": "Heavy snowfall blocked the road.",
+        "example_zh": "大雪封住道路。"
+      },
+      {
+        "id": "b2l1-p022",
+        "phrase": "be attentive in class",
+        "pos": "ph.",
+        "zh": "上課專心",
+        "example_en": "Students should be attentive in class.",
+        "example_zh": "學生上課應專心。"
+      },
+      {
+        "id": "b2l1-p023",
+        "phrase": "in the middle of the night",
+        "pos": "ph.",
+        "zh": "在半夜",
+        "example_en": "The phone rang in the middle of the night.",
+        "example_zh": "電話在半夜響起。"
+      },
+      {
+        "id": "b2l1-p024",
+        "phrase": "a twelve-story hotel",
+        "pos": "ph.",
+        "zh": "一棟十二層樓飯店",
+        "example_en": "They built a twelve-story hotel.",
+        "example_zh": "他們建造一棟十二層樓飯店。"
+      },
+      {
+        "id": "b2l1-p025",
+        "phrase": "feel a sharp pain in one’s leg",
+        "pos": "ph.",
+        "zh": "感到腿部劇痛",
+        "example_en": "He felt a sharp pain in his leg.",
+        "example_zh": "他感到腿部劇痛。"
+      },
+      {
+        "id": "b2l1-p026",
+        "phrase": "unbearable pain",
+        "pos": "ph.",
+        "zh": "難以忍受的疼痛",
+        "example_en": "She was in unbearable pain.",
+        "example_zh": "她承受難以忍受的疼痛。"
+      },
+      {
+        "id": "b2l1-p027",
+        "phrase": "in horror",
+        "pos": "ph.",
+        "zh": "驚恐地",
+        "example_en": "They watched in horror.",
+        "example_zh": "他們驚恐地觀看。"
+      },
+      {
+        "id": "b2l1-p028",
+        "phrase": "in spite of",
+        "pos": "ph.",
+        "zh": "儘管",
+        "example_en": "In spite of the rain, we went out.",
+        "example_zh": "儘管下雨，我們仍外出。"
+      },
+      {
+        "id": "b2l1-p029",
+        "phrase": "start off strong",
+        "pos": "ph.",
+        "zh": "一開始就表現強勁",
+        "example_en": "The team started off strong.",
+        "example_zh": "隊伍一開始就表現強勁。"
+      },
+      {
+        "id": "b2l1-p030",
+        "phrase": "in tears",
+        "pos": "ph.",
+        "zh": "含淚地",
+        "example_en": "She left the room in tears.",
+        "example_zh": "她含淚離開房間。"
+      },
+      {
+        "id": "b2l1-p031",
+        "phrase": "overtake the competitors",
+        "pos": "ph.",
+        "zh": "超越競爭者",
+        "example_en": "The runner overtook the competitors.",
+        "example_zh": "跑者超越競爭者。"
+      },
+      {
+        "id": "b2l1-p032",
+        "phrase": "dash toward the finish line",
+        "pos": "ph.",
+        "zh": "衝向終點線",
+        "example_en": "He dashed toward the finish line.",
+        "example_zh": "他衝向終點線。"
+      },
+      {
+        "id": "b2l1-p033",
+        "phrase": "elective course",
+        "pos": "ph.",
+        "zh": "選修課",
+        "example_en": "I chose an elective course in art.",
+        "example_zh": "我選了一門藝術選修課。"
+      },
+      {
+        "id": "b2l1-p034",
+        "phrase": "fall from the uneven bars",
+        "pos": "ph.",
+        "zh": "從高低槓摔下",
+        "example_en": "The gymnast fell from the uneven bars.",
+        "example_zh": "體操選手從高低槓摔下。"
+      },
+      {
+        "id": "b2l1-p035",
+        "phrase": "undergo physiotherapy",
+        "pos": "ph.",
+        "zh": "接受物理治療",
+        "example_en": "She underwent physiotherapy after surgery.",
+        "example_zh": "她手術後接受物理治療。"
+      },
+      {
+        "id": "b2l1-p036",
+        "phrase": "lead the pack",
+        "pos": "ph.",
+        "zh": "領先群體",
+        "example_en": "The cyclist led the pack.",
+        "example_zh": "自行車選手領先群體。"
+      },
+      {
+        "id": "b2l1-p037",
+        "phrase": "the final stretch",
+        "pos": "ph.",
+        "zh": "最後階段",
+        "example_en": "The runners entered the final stretch.",
+        "example_zh": "跑者進入最後階段。"
+      },
+      {
+        "id": "b2l1-p038",
+        "phrase": "keep pace",
+        "pos": "ph.",
+        "zh": "保持步調",
+        "example_en": "Try to keep pace with the group.",
+        "example_zh": "試著跟上團體步調。"
+      },
+      {
+        "id": "b2l1-p039",
+        "phrase": "within seconds",
+        "pos": "ph.",
+        "zh": "在幾秒內",
+        "example_en": "The fire spread within seconds.",
+        "example_zh": "火勢在幾秒內蔓延。"
+      },
+      {
+        "id": "b2l1-p040",
+        "phrase": "medical staff member",
+        "pos": "ph.",
+        "zh": "醫療工作人員",
+        "example_en": "A medical staff member helped him.",
+        "example_zh": "一名醫療工作人員幫助他。"
+      },
+      {
+        "id": "b2l1-p041",
+        "phrase": "rush to",
+        "pos": "ph.",
+        "zh": "衝往",
+        "example_en": "They rushed to the hospital.",
+        "example_zh": "他們衝往醫院。"
+      },
+      {
+        "id": "b2l1-p042",
+        "phrase": "rise to one’s feet",
+        "pos": "ph.",
+        "zh": "站起來",
+        "example_en": "He rose to his feet slowly.",
+        "example_zh": "他慢慢站起來。"
+      },
+      {
+        "id": "b2l1-p043",
+        "phrase": "be eliminated from",
+        "pos": "ph.",
+        "zh": "被淘汰出……",
+        "example_en": "Our team was eliminated from the tournament.",
+        "example_zh": "我們隊伍被淘汰出錦標賽。"
+      },
+      {
+        "id": "b2l1-p044",
+        "phrase": "polish one’s language skills",
+        "pos": "ph.",
+        "zh": "磨練某人的語言能力",
+        "example_en": "She travels to polish her language skills.",
+        "example_zh": "她旅行以磨練語言能力。"
+      },
+      {
+        "id": "b2l1-p045",
+        "phrase": "keep on doing",
+        "pos": "ph.",
+        "zh": "繼續做……",
+        "example_en": "Keep on practicing every day.",
+        "example_zh": "繼續每天練習。"
+      },
+      {
+        "id": "b2l1-p046",
+        "phrase": "take online courses",
+        "pos": "ph.",
+        "zh": "上線上課程",
+        "example_en": "He takes online courses at night.",
+        "example_zh": "他晚上上線上課程。"
+      },
+      {
+        "id": "b2l1-p047",
+        "phrase": "hike through the rugged mountains",
+        "pos": "ph.",
+        "zh": "徒步穿越崎嶇山區",
+        "example_en": "We hiked through the rugged mountains.",
+        "example_zh": "我們徒步穿越崎嶇山區。"
+      },
+      {
+        "id": "b2l1-p048",
+        "phrase": "difficult terrain",
+        "pos": "ph.",
+        "zh": "困難地形",
+        "example_en": "The team crossed difficult terrain.",
+        "example_zh": "隊伍穿越困難地形。"
+      },
+      {
+        "id": "b2l1-p049",
+        "phrase": "reach one’s destination",
+        "pos": "ph.",
+        "zh": "抵達某人的目的地",
+        "example_en": "We reached our destination before dark.",
+        "example_zh": "我們天黑前抵達目的地。"
+      },
+      {
+        "id": "b2l1-p050",
+        "phrase": "a seat in the stands",
+        "pos": "ph.",
+        "zh": "看台上的座位",
+        "example_en": "I found a seat in the stands.",
+        "example_zh": "我在看台找到一個座位。"
+      },
+      {
+        "id": "b2l1-p051",
+        "phrase": "make one’s way",
+        "pos": "ph.",
+        "zh": "前進；設法到達",
+        "example_en": "We made our way through the crowd.",
+        "example_zh": "我們穿過人群前進。"
+      },
+      {
+        "id": "b2l1-p052",
+        "phrase": "stop sb. from",
+        "pos": "ph.",
+        "zh": "阻止某人……",
+        "example_en": "The fence stopped children from entering.",
+        "example_zh": "圍欄阻止孩子進入。"
+      },
+      {
+        "id": "b2l1-p053",
+        "phrase": "in that case",
+        "pos": "ph.",
+        "zh": "既然如此",
+        "example_en": "In that case, let’s leave now.",
+        "example_zh": "既然如此，我們現在離開吧。"
+      },
+      {
+        "id": "b2l1-p054",
+        "phrase": "light up with joy",
+        "pos": "ph.",
+        "zh": "因喜悅而容光煥發",
+        "example_en": "Her face lit up with joy.",
+        "example_zh": "她的臉因喜悅而容光煥發。"
+      },
+      {
+        "id": "b2l1-p055",
+        "phrase": "press conference",
+        "pos": "ph.",
+        "zh": "記者會",
+        "example_en": "The mayor held a press conference.",
+        "example_zh": "市長舉行記者會。"
+      },
+      {
+        "id": "b2l1-p056",
+        "phrase": "pressure from schoolwork",
+        "pos": "ph.",
+        "zh": "課業壓力",
+        "example_en": "Pressure from schoolwork affected his sleep.",
+        "example_zh": "課業壓力影響他的睡眠。"
+      },
+      {
+        "id": "b2l1-p057",
+        "phrase": "binge-watch Korean dramas",
+        "pos": "ph.",
+        "zh": "狂看韓劇",
+        "example_en": "They binge-watched Korean dramas all weekend.",
+        "example_zh": "他們整個週末狂看韓劇。"
+      },
+      {
+        "id": "b2l1-p058",
+        "phrase": "no-parking zone",
+        "pos": "ph.",
+        "zh": "禁止停車區",
+        "example_en": "This is a no-parking zone.",
+        "example_zh": "這裡是禁止停車區。"
+      },
+      {
+        "id": "b2l1-p059",
+        "phrase": "place one’s order",
+        "pos": "ph.",
+        "zh": "下訂單",
+        "example_en": "Please place your order at the counter.",
+        "example_zh": "請在櫃檯下訂單。"
+      },
+      {
+        "id": "b2l1-p060",
+        "phrase": "arm in arm",
+        "pos": "ph.",
+        "zh": "手挽手",
+        "example_en": "The couple walked arm in arm.",
+        "example_zh": "這對夫妻手挽手走路。"
+      },
+      {
+        "id": "b2l1-p061",
+        "phrase": "hand in hand",
+        "pos": "ph.",
+        "zh": "手牽手",
+        "example_en": "The children walked hand in hand.",
+        "example_zh": "孩子們手牽手走路。"
+      },
+      {
+        "id": "b2l1-p062",
+        "phrase": "side by side",
+        "pos": "ph.",
+        "zh": "並肩",
+        "example_en": "They worked side by side.",
+        "example_zh": "他們並肩工作。"
+      },
+      {
+        "id": "b2l1-p063",
+        "phrase": "carry…through",
+        "pos": "ph.",
+        "zh": "幫助……渡過",
+        "example_en": "Her friends carried her through the crisis.",
+        "example_zh": "朋友幫助她渡過危機。"
+      },
+      {
+        "id": "b2l1-p064",
+        "phrase": "cram school",
+        "pos": "ph.",
+        "zh": "補習班",
+        "example_en": "He attends cram school after class.",
+        "example_zh": "他放學後上補習班。"
+      },
+      {
+        "id": "b2l1-p065",
+        "phrase": "pamper oneself",
+        "pos": "ph.",
+        "zh": "寵愛自己",
+        "example_en": "She pampered herself with a spa day.",
+        "example_zh": "她用一天做 SPA 寵愛自己。"
+      },
+      {
+        "id": "b2l1-p066",
+        "phrase": "silent assassin",
+        "pos": "ph.",
+        "zh": "沉默的刺客",
+        "example_en": "The game features a silent assassin.",
+        "example_zh": "遊戲中有一名沉默的刺客。"
+      },
+      {
+        "id": "b2l1-p067",
+        "phrase": "be crowned the champion of",
+        "pos": "ph.",
+        "zh": "被加冕為……冠軍",
+        "example_en": "She was crowned the champion of the race.",
+        "example_zh": "她被加冕為比賽冠軍。"
+      },
+      {
+        "id": "b2l1-p068",
+        "phrase": "win the final",
+        "pos": "ph.",
+        "zh": "贏得決賽",
+        "example_en": "Our team won the final.",
+        "example_zh": "我們隊伍贏得決賽。"
+      },
+      {
+        "id": "b2l1-p069",
+        "phrase": "show total dedication to",
+        "pos": "ph.",
+        "zh": "對……展現完全奉獻",
+        "example_en": "He showed total dedication to his work.",
+        "example_zh": "他對工作展現完全奉獻。"
+      },
+      {
+        "id": "b2l1-p070",
+        "phrase": "do detailed studies",
+        "pos": "ph.",
+        "zh": "進行詳細研究",
+        "example_en": "Scientists did detailed studies of the species.",
+        "example_zh": "科學家對該物種進行詳細研究。"
+      },
+      {
+        "id": "b2l1-p071",
+        "phrase": "dedicate oneself to",
+        "pos": "ph.",
+        "zh": "致力於",
+        "example_en": "She dedicated herself to education.",
+        "example_zh": "她致力於教育。"
+      },
+      {
+        "id": "b2l1-p072",
+        "phrase": "come in first",
+        "pos": "ph.",
+        "zh": "獲得第一名",
+        "example_en": "He came in first in the race.",
+        "example_zh": "他在比賽中獲得第一名。"
+      },
+      {
+        "id": "b2l1-p073",
+        "phrase": "suffer a serious injury",
+        "pos": "ph.",
+        "zh": "遭受嚴重傷害",
+        "example_en": "The player suffered a serious injury.",
+        "example_zh": "球員遭受嚴重傷害。"
+      },
+      {
+        "id": "b2l1-p074",
+        "phrase": "escape without injury",
+        "pos": "ph.",
+        "zh": "未受傷逃脫",
+        "example_en": "The passengers escaped without injury.",
+        "example_zh": "乘客未受傷逃脫。"
+      },
+      {
+        "id": "b2l1-p075",
+        "phrase": "add insult to injury",
+        "pos": "ph.",
+        "zh": "雪上加霜",
+        "example_en": "The delay added insult to injury.",
+        "example_zh": "延誤讓情況雪上加霜。"
+      },
+      {
+        "id": "b2l1-p076",
+        "phrase": "badly injure oneself",
+        "pos": "ph.",
+        "zh": "使自己嚴重受傷",
+        "example_en": "He badly injured himself at work.",
+        "example_zh": "他在工作時使自己嚴重受傷。"
+      },
+      {
+        "id": "b2l1-p077",
+        "phrase": "overnight success",
+        "pos": "ph.",
+        "zh": "一夕成功",
+        "example_en": "The singer became an overnight success.",
+        "example_zh": "歌手一夕成名。"
+      },
+      {
+        "id": "b2l1-p078",
+        "phrase": "face many difficulties",
+        "pos": "ph.",
+        "zh": "面臨許多困難",
+        "example_en": "New students face many difficulties.",
+        "example_zh": "新生面臨許多困難。"
+      },
+      {
+        "id": "b2l1-p079",
+        "phrase": "succeed in",
+        "pos": "ph.",
+        "zh": "成功做到",
+        "example_en": "She succeeded in solving the puzzle.",
+        "example_zh": "她成功解開謎題。"
+      },
+      {
+        "id": "b2l1-p080",
+        "phrase": "be successful in",
+        "pos": "ph.",
+        "zh": "在……方面成功",
+        "example_en": "He is successful in business.",
+        "example_zh": "他在商業上成功。"
+      },
+      {
+        "id": "b2l1-p081",
+        "phrase": "experience a sharp pain",
+        "pos": "ph.",
+        "zh": "感到劇痛",
+        "example_en": "I experienced a sharp pain in my back.",
+        "example_zh": "我感到背部劇痛。"
+      },
+      {
+        "id": "b2l1-p082",
+        "phrase": "pull out a rotten tooth",
+        "pos": "ph.",
+        "zh": "拔掉蛀牙",
+        "example_en": "The dentist pulled out a rotten tooth.",
+        "example_zh": "牙醫拔掉蛀牙。"
+      },
+      {
+        "id": "b2l1-p083",
+        "phrase": "suffer from the pain",
+        "pos": "ph.",
+        "zh": "承受疼痛",
+        "example_en": "He suffered from the pain for days.",
+        "example_zh": "他承受疼痛好幾天。"
+      },
+      {
+        "id": "b2l1-p084",
+        "phrase": "a pain in the neck",
+        "pos": "ph.",
+        "zh": "討厭的人或事",
+        "example_en": "That noisy neighbor is a pain in the neck.",
+        "example_zh": "那個吵鬧的鄰居很討厭。"
+      },
+      {
+        "id": "b2l1-p085",
+        "phrase": "turn the tight handle",
+        "pos": "ph.",
+        "zh": "轉動緊繃的把手",
+        "example_en": "Turn the tight handle slowly.",
+        "example_zh": "慢慢轉動緊繃的把手。"
+      },
+      {
+        "id": "b2l1-p086",
+        "phrase": "sore wrist",
+        "pos": "ph.",
+        "zh": "疼痛的手腕",
+        "example_en": "Typing gave me a sore wrist.",
+        "example_zh": "打字讓我的手腕疼痛。"
+      },
+      {
+        "id": "b2l1-p087",
+        "phrase": "painful memory",
+        "pos": "ph.",
+        "zh": "痛苦的回憶",
+        "example_en": "The song brought back a painful memory.",
+        "example_zh": "那首歌勾起痛苦的回憶。"
+      },
+      {
+        "id": "b2l1-p088",
+        "phrase": "take immediate action",
+        "pos": "ph.",
+        "zh": "立即採取行動",
+        "example_en": "Officials took immediate action.",
+        "example_zh": "官員立即採取行動。"
+      },
+      {
+        "id": "b2l1-p089",
+        "phrase": "arrive at the scene of the crime",
+        "pos": "ph.",
+        "zh": "抵達犯罪現場",
+        "example_en": "Police arrived at the scene of the crime.",
+        "example_zh": "警方抵達犯罪現場。"
+      },
+      {
+        "id": "b2l1-p090",
+        "phrase": "feel dizzy",
+        "pos": "ph.",
+        "zh": "感到頭暈",
+        "example_en": "I feel dizzy after standing up.",
+        "example_zh": "我站起來後感到頭暈。"
+      },
+      {
+        "id": "b2l1-p091",
+        "phrase": "a strong typhoon strike",
+        "pos": "ph.",
+        "zh": "強烈颱風襲擊",
+        "example_en": "A strong typhoon struck the island.",
+        "example_zh": "強烈颱風襲擊島嶼。"
+      },
+      {
+        "id": "b2l1-p092",
+        "phrase": "the sudden collapse of",
+        "pos": "ph.",
+        "zh": "突然倒塌",
+        "example_en": "The sudden collapse of the bridge shocked everyone.",
+        "example_zh": "橋樑突然倒塌令大家震驚。"
+      },
+      {
+        "id": "b2l1-p093",
+        "phrase": "attend medical school",
+        "pos": "ph.",
+        "zh": "就讀醫學院",
+        "example_en": "She plans to attend medical school.",
+        "example_zh": "她計畫就讀醫學院。"
+      },
+      {
+        "id": "b2l1-p094",
+        "phrase": "medical history",
+        "pos": "ph.",
+        "zh": "病歷",
+        "example_en": "The doctor asked about my medical history.",
+        "example_zh": "醫生詢問我的病歷。"
+      },
+      {
+        "id": "b2l1-p095",
+        "phrase": "movie theater",
+        "pos": "ph.",
+        "zh": "電影院",
+        "example_en": "We met at the movie theater.",
+        "example_zh": "我們在電影院見面。"
+      },
+      {
+        "id": "b2l1-p096",
+        "phrase": "Bread is the staff of life.",
+        "pos": "ph.",
+        "zh": "民以食為天",
+        "example_en": "Bread is the staff of life.",
+        "example_zh": "民以食為天。"
+      },
+      {
+        "id": "b2l1-p097",
+        "phrase": "it takes courage",
+        "pos": "ph.",
+        "zh": "需要勇氣",
+        "example_en": "It takes courage to speak up.",
+        "example_zh": "挺身發言需要勇氣。"
+      },
+      {
+        "id": "b2l1-p098",
+        "phrase": "mental strength",
+        "pos": "ph.",
+        "zh": "心理力量",
+        "example_en": "Athletes need mental strength.",
+        "example_zh": "運動員需要心理力量。"
+      },
+      {
+        "id": "b2l1-p099",
+        "phrase": "handle the stress",
+        "pos": "ph.",
+        "zh": "應付壓力",
+        "example_en": "She learned to handle the stress.",
+        "example_zh": "她學會應付壓力。"
+      },
+      {
+        "id": "b2l1-p100",
+        "phrase": "build up one’s strength",
+        "pos": "ph.",
+        "zh": "增強某人的力量",
+        "example_en": "Exercise builds up one’s strength.",
+        "example_zh": "運動增強力量。"
+      },
+      {
+        "id": "b2l1-p101",
+        "phrase": "pillar of strength",
+        "pos": "ph.",
+        "zh": "力量支柱",
+        "example_en": "Her family was a pillar of strength.",
+        "example_zh": "她的家人是力量支柱。"
+      },
+      {
+        "id": "b2l1-p102",
+        "phrase": "strengthen the bond between",
+        "pos": "ph.",
+        "zh": "加強……之間的連結",
+        "example_en": "Shared meals strengthen the bond between families.",
+        "example_zh": "共餐加強家庭之間的連結。"
+      },
+      {
+        "id": "b2l1-p103",
+        "phrase": "show one’s support for",
+        "pos": "ph.",
+        "zh": "表達對……的支持",
+        "example_en": "We showed our support for the team.",
+        "example_zh": "我們表達對隊伍的支持。"
+      },
+      {
+        "id": "b2l1-p104",
+        "phrase": "support sb. in sth.",
+        "pos": "ph.",
+        "zh": "在某事上支持某人",
+        "example_en": "Her parents supported her in her studies.",
+        "example_zh": "她的父母在學業上支持她。"
+      },
+      {
+        "id": "b2l1-p105",
+        "phrase": "pay one’s flight school fees",
+        "pos": "ph.",
+        "zh": "支付某人的飛行學校學費",
+        "example_en": "He worked to pay his flight school fees.",
+        "example_zh": "他工作支付飛行學校學費。"
+      },
+      {
+        "id": "b2l1-p106",
+        "phrase": "huge stone pillar",
+        "pos": "ph.",
+        "zh": "巨大的石柱",
+        "example_en": "A huge stone pillar stood at the gate.",
+        "example_zh": "大門旁矗立一根巨大石柱。"
+      },
+      {
+        "id": "b2l1-p107",
+        "phrase": "with a heavy load in back",
+        "pos": "ph.",
+        "zh": "背著沉重負荷",
+        "example_en": "He climbed with a heavy load in back.",
+        "example_zh": "他背著沉重負荷攀爬。"
+      },
+      {
+        "id": "b2l1-p108",
+        "phrase": "struggle up the steep hill",
+        "pos": "ph.",
+        "zh": "艱難爬上陡坡",
+        "example_en": "They struggled up the steep hill.",
+        "example_zh": "他們艱難爬上陡坡。"
+      },
+      {
+        "id": "b2l1-p109",
+        "phrase": "struggle for breath",
+        "pos": "ph.",
+        "zh": "掙扎呼吸",
+        "example_en": "The runner struggled for breath.",
+        "example_zh": "跑者掙扎呼吸。"
+      },
+      {
+        "id": "b2l1-p110",
+        "phrase": "miss a whole week of school",
+        "pos": "ph.",
+        "zh": "整整缺課一週",
+        "example_en": "She missed a whole week of school.",
+        "example_zh": "她整整缺課一週。"
+      },
+      {
+        "id": "b2l1-p111",
+        "phrase": "quite a struggle for sb",
+        "pos": "ph.",
+        "zh": "對某人而言相當艱難",
+        "example_en": "The climb was quite a struggle for him.",
+        "example_zh": "攀登對他而言相當艱難。"
+      },
+      {
+        "id": "b2l1-p112",
+        "phrase": "take pride in",
+        "pos": "ph.",
+        "zh": "以……為傲",
+        "example_en": "We take pride in our work.",
+        "example_zh": "我們以工作為傲。"
+      },
+      {
+        "id": "b2l1-p113",
+        "phrase": "be proud of",
+        "pos": "ph.",
+        "zh": "以……為榮",
+        "example_en": "She is proud of her son.",
+        "example_zh": "她以兒子為榮。"
+      },
+      {
+        "id": "b2l1-p114",
+        "phrase": "get very emotional",
+        "pos": "ph.",
+        "zh": "變得非常激動",
+        "example_en": "He got very emotional at the ceremony.",
+        "example_zh": "他在典禮上變得非常激動。"
+      },
+      {
+        "id": "b2l1-p115",
+        "phrase": "hold back the tears",
+        "pos": "ph.",
+        "zh": "忍住眼淚",
+        "example_en": "She held back the tears.",
+        "example_zh": "她忍住眼淚。"
+      },
+      {
+        "id": "b2l1-p116",
+        "phrase": "graduate from law school",
+        "pos": "ph.",
+        "zh": "法律學院畢業",
+        "example_en": "He graduated from law school.",
+        "example_zh": "他法律學院畢業。"
+      },
+      {
+        "id": "b2l1-p117",
+        "phrase": "emotional quotient",
+        "pos": "ph.",
+        "zh": "情緒商數",
+        "example_en": "Emotional quotient helps at work.",
+        "example_zh": "情緒商數有助於工作。"
+      },
+      {
+        "id": "b2l1-p118",
+        "phrase": "emotional support",
+        "pos": "ph.",
+        "zh": "情感支持",
+        "example_en": "Friends provide emotional support.",
+        "example_zh": "朋友提供情感支持。"
+      },
+      {
+        "id": "b2l1-p119",
+        "phrase": "express one’s emotions",
+        "pos": "ph.",
+        "zh": "表達某人的情緒",
+        "example_en": "Art helps her express her emotions.",
+        "example_zh": "藝術幫助她表達情緒。"
+      },
+      {
+        "id": "b2l1-p120",
+        "phrase": "be full of emotion",
+        "pos": "ph.",
+        "zh": "充滿情感",
+        "example_en": "Her speech was full of emotion.",
+        "example_zh": "她的演講充滿情感。"
+      },
+      {
+        "id": "b2l1-p121",
+        "phrase": "show one’s admiration for sb.",
+        "pos": "ph.",
+        "zh": "表達對某人的欽佩",
+        "example_en": "He showed his admiration for the coach.",
+        "example_zh": "他表達對教練的欽佩。"
+      },
+      {
+        "id": "b2l1-p122",
+        "phrase": "mutual admiration society",
+        "pos": "ph.",
+        "zh": "互相吹捧的團體",
+        "example_en": "The group became a mutual admiration society.",
+        "example_zh": "這團體變成互相吹捧的圈子。"
+      },
+      {
+        "id": "b2l1-p123",
+        "phrase": "admire sb. for sth.",
+        "pos": "ph.",
+        "zh": "因某事欽佩某人",
+        "example_en": "I admire her for her courage.",
+        "example_zh": "我因她的勇氣而欽佩她。"
+      },
+      {
+        "id": "b2l1-p124",
+        "phrase": "have great respect for sb.",
+        "pos": "ph.",
+        "zh": "非常尊敬某人",
+        "example_en": "We have great respect for our teacher.",
+        "example_zh": "我們非常尊敬老師。"
+      },
+      {
+        "id": "b2l1-p125",
+        "phrase": "agree with",
+        "pos": "ph.",
+        "zh": "同意",
+        "example_en": "I agree with your opinion.",
+        "example_zh": "我同意你的看法。"
+      },
+      {
+        "id": "b2l1-p126",
+        "phrase": "respect one’s opinions",
+        "pos": "ph.",
+        "zh": "尊重某人的意見",
+        "example_en": "We should respect others’ opinions.",
+        "example_zh": "我們應尊重他人意見。"
+      },
+      {
+        "id": "b2l1-p127",
+        "phrase": "work long hours for several days in a row",
+        "pos": "ph.",
+        "zh": "連續幾天長時間工作",
+        "example_en": "They worked long hours for several days in a row.",
+        "example_zh": "他們連續幾天長時間工作。"
+      },
+      {
+        "id": "b2l1-p128",
+        "phrase": "bump into",
+        "pos": "ph.",
+        "zh": "偶然遇到",
+        "example_en": "I bumped into an old friend.",
+        "example_zh": "我偶然遇到老朋友。"
+      },
+      {
+        "id": "b2l1-p129",
+        "phrase": "a former professional wrestler",
+        "pos": "ph.",
+        "zh": "前職業摔角手",
+        "example_en": "He is a former professional wrestler.",
+        "example_zh": "他是前職業摔角手。"
+      },
+      {
+        "id": "b2l1-p130",
+        "phrase": "make sb a household name",
+        "pos": "ph.",
+        "zh": "使某人成為家喻戶曉的人",
+        "example_en": "The show made her a household name.",
+        "example_zh": "節目使她成為家喻戶曉的人。"
+      },
+      {
+        "id": "b2l1-p131",
+        "phrase": "make sb a legend",
+        "pos": "ph.",
+        "zh": "使某人成為傳奇",
+        "example_en": "The victory made him a legend.",
+        "example_zh": "勝利使他成為傳奇。"
+      },
+      {
+        "id": "b2l1-p132",
+        "phrase": "medical insurance",
+        "pos": "ph.",
+        "zh": "醫療保險",
+        "example_en": "Medical insurance covered the treatment.",
+        "example_zh": "醫療保險支付治療費。"
+      },
+      {
+        "id": "b2l1-p133",
+        "phrase": "take off at great speed",
+        "pos": "ph.",
+        "zh": "高速起飛",
+        "example_en": "The plane took off at great speed.",
+        "example_zh": "飛機高速起飛。"
+      },
+      {
+        "id": "b2l1-p134",
+        "phrase": "race down the runway",
+        "pos": "ph.",
+        "zh": "沿跑道飛奔",
+        "example_en": "The plane raced down the runway.",
+        "example_zh": "飛機沿跑道飛奔。"
+      },
+      {
+        "id": "b2l1-p135",
+        "phrase": "take off into the air",
+        "pos": "ph.",
+        "zh": "升空",
+        "example_en": "The rocket took off into the air.",
+        "example_zh": "火箭升空。"
+      },
+      {
+        "id": "b2l1-p136",
+        "phrase": "improve one’s basketball skills",
+        "pos": "ph.",
+        "zh": "提升某人的籃球技巧",
+        "example_en": "He practices to improve his basketball skills.",
+        "example_zh": "他練習提升籃球技巧。"
+      },
+      {
+        "id": "b2l1-p137",
+        "phrase": "behind schedule",
+        "pos": "ph.",
+        "zh": "落後進度",
+        "example_en": "The project is behind schedule.",
+        "example_zh": "計畫落後進度。"
+      },
+      {
+        "id": "b2l1-p138",
+        "phrase": "speed up production",
+        "pos": "ph.",
+        "zh": "加快生產",
+        "example_en": "The factory sped up production.",
+        "example_zh": "工廠加快生產。"
+      },
+      {
+        "id": "b2l1-p139",
+        "phrase": "meet the increasing demand for",
+        "pos": "ph.",
+        "zh": "滿足日益增加的……需求",
+        "example_en": "The company expanded to meet the increasing demand for phones.",
+        "example_zh": "公司擴張以滿足日益增加的手機需求。"
+      },
+      {
+        "id": "b2l1-p140",
+        "phrase": "stock up on food",
+        "pos": "ph.",
+        "zh": "囤積食物",
+        "example_en": "Families stocked up on food before the storm.",
+        "example_zh": "家庭在暴風雨前囤積食物。"
+      },
+      {
+        "id": "b2l1-p141",
+        "phrase": "fall down on the track",
+        "pos": "ph.",
+        "zh": "在跑道上跌倒",
+        "example_en": "The runner fell down on the track.",
+        "example_zh": "跑者在跑道上跌倒。"
+      },
+      {
+        "id": "b2l1-p142",
+        "phrase": "in the 100-meter dash",
+        "pos": "ph.",
+        "zh": "在百公尺短跑中",
+        "example_en": "She won in the 100-meter dash.",
+        "example_zh": "她贏得百公尺短跑。"
+      },
+      {
+        "id": "b2l1-p143",
+        "phrase": "go off",
+        "pos": "ph.",
+        "zh": "響起；爆炸",
+        "example_en": "The alarm went off at six.",
+        "example_zh": "鬧鐘六點響起。"
+      },
+      {
+        "id": "b2l1-p144",
+        "phrase": "tremble with fear",
+        "pos": "ph.",
+        "zh": "因恐懼發抖",
+        "example_en": "The child trembled with fear.",
+        "example_zh": "孩子因恐懼發抖。"
+      },
+      {
+        "id": "b2l1-p145",
+        "phrase": "deliver a speech",
+        "pos": "ph.",
+        "zh": "發表演講",
+        "example_en": "The president delivered a speech.",
+        "example_zh": "總統發表演講。"
+      },
+      {
+        "id": "b2l1-p146",
+        "phrase": "attend the swimming competition",
+        "pos": "ph.",
+        "zh": "參加游泳比賽",
+        "example_en": "Our class attended the swimming competition.",
+        "example_zh": "我們班參加游泳比賽。"
+      },
+      {
+        "id": "b2l1-p147",
+        "phrase": "dedicate all one’s time to",
+        "pos": "ph.",
+        "zh": "把全部時間奉獻給……",
+        "example_en": "She dedicated all her time to research.",
+        "example_zh": "她把全部時間奉獻給研究。"
+      },
+      {
+        "id": "b2l1-p148",
+        "phrase": "the lack of staff",
+        "pos": "ph.",
+        "zh": "人手不足",
+        "example_en": "The lack of staff delayed the service.",
+        "example_zh": "人手不足延誤服務。"
+      },
+      {
+        "id": "b2l1-p149",
+        "phrase": "provide immediate support",
+        "pos": "ph.",
+        "zh": "提供立即支援",
+        "example_en": "The team provided immediate support.",
+        "example_zh": "團隊提供立即支援。"
+      },
+      {
+        "id": "b2l1-p150",
+        "phrase": "face challenges",
+        "pos": "ph.",
+        "zh": "面對挑戰",
+        "example_en": "We face challenges every day.",
+        "example_zh": "我們每天面對挑戰。"
+      }
+    ]
   },
   "grammar": {
-    "points": [],
+    "points": [
+      {
+        "id": "b2l1-g1",
+        "title": "感官動詞 + 受詞 + 受詞補語(VR/R-ing/p.p)",
+        "examples": [
+          "VR.: 表達「看到/聽到/感受到完整的事件」",
+          "The crowd watches the UK’s Derek Redmond take off.",
+          "Fred observed the robbers break the window and enter the bank, so he called the police.",
+          "V-ing: 表達「看到/聽到/感受到事情正在發生」",
+          "Once up on the stage, Kristy could feel her heart beating like a drum.",
+          "V-ed: 表達「看到/聽到/感受到......被......」",
+          "We saw Hamlet performed by a drama club last week."
+        ]
+      },
+      {
+        "id": "b2l1-g2",
+        "title": "despite / in spite of V.S. although/ even though",
+        "examples": [
+          "The people of the world have seen someone fall and rise again—despite the disappointment, despite the pain.",
+          "In spite of having a cold, Jean delivered her speech perfectly.",
+          "Even though she had a cold, Jean delivered her speech perfectly."
+        ]
+      }
+    ],
     "sentence_structures": {
       "items": [
         {
@@ -810,6 +2034,6 @@
     }
   },
   "text_genre": {
-    "raw_text": ""
+    "raw_text": "The story of Derek Redmond’s “last 400-meter race” follows a narrative text structure with the information of 5W1H (who, where, why, what, how). Refer to the graphic organizer in the textbook to get a clearer idea."
   }
 }
